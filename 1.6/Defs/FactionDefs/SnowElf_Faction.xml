@@ -17,7 +17,7 @@
         <canSiege>true</canSiege>
         <canStageAttacks>true</canStageAttacks>
         <leaderTitle>Knight-Paladin</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_FalmerSettlement</factionIconPath>
         <techLevel>Medieval</techLevel>
         <fixedName>Snow Elf Empire</fixedName>
         <allowedCultures>
