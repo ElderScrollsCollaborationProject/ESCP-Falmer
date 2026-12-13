@@ -11,7 +11,7 @@
         <pawnSingular>Snow Elf</pawnSingular>
         <pawnsPlural>Snow Elves</pawnsPlural>
         <leaderTitle>Arch-Curate</leaderTitle>
-        <factionIconPath>World/WorldObjects/Expanding/Empire</factionIconPath>
+        <factionIconPath>World/WorldObjects/Expanding/ESCP_FalmerSettlement</factionIconPath>
         <colorSpectrum>
             <li>(0.78, 0.85, 0.95)</li>
         </colorSpectrum>
